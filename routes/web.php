@@ -9,3 +9,7 @@ Route::get('/', function () {
 Route::view('/home', 'home')
     ->middleware(['auth'])
     ->name('home');
+
+Route::view('/dashboard', 'dashboard')
+    ->middleware(['auth'])
+    ->name('dashboard');
